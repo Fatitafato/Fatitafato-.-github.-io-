@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Fatimato Alyass</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Georgia', 'Times New Roman', serif;
+        }
+        body {
+            background-color: #e9ecef;
+            color: #222;
+            padding: 30px 15px;
+        }
+        .cv-page {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 45px 50px;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        /* Header */
+        .header {
+            text-align: center;
+            border-bottom: 1.5px solid #222;
+            padding-bottom: 18px;
+            margin-bottom: 22px;
+        }
+        .header h1 {
+            font-size: 28px;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+            color: #111;
+        }
+        .header .subtitle {
+            font-size: 15px;
+            font-weight: bold;
+            color: #444;
+            margin-bottom: 8px;
+            font-family: Arial, sans-serif;
+        }
+        .header .contact-info {
+            font-size: 13px;
+            color: #333;
+            font-family: Arial, sans-serif;
+        }
+        .header .contact-info a {
+            color: #1e3c72;
+            text-decoration: none;
+        }
+
+        /* Section Layout (2 Columns like the photo) */
+        .section {
+            display: flex;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 16px;
+            margin-bottom: 16px;
+        }
+        .section:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+        .section-left {
+            width: 26%;
+            padding-right: 15px;
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+            color: #333;
+            letter-spacing: 0.5px;
+        }
+        .section-right {
+            width: 74%;
+            font-family: Arial, sans-serif;
+            font-size: 13.5px;
+            line-height: 1.5;
+        }
+
+        /* Items inside right column */
+        .item {
+            margin-bottom: 14px;
+        }
+        .item:last-child {
+            margin-bottom: 0;
+        }
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            color: #111;
+            margin-bottom: 3px;
+        }
+        .item-date {
+            font-size: 12px;
+            color: #555;
+            font-weight: normal;
+        }
+        .item ul {
+            padding-left: 18px;
+            margin-top: 4px;
+            color: #333;
+        }
+        .item ul li {
+            margin-bottom: 3px;
+        }
+
+        /* Print Button (Hidden when printing/saving as PDF) */
+        .print-bar {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        .print-btn {
+            background: #1e3c72;
+            color: white;
+            border: none;
+            padding: 10px 22px;
+            font-size: 14px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-family: Arial, sans-serif;
+            font-weight: bold;
+        }
+        .print-btn:hover {
+            background: #2a5298;
+        }
+
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .cv-page {
+                box-shadow: none;
+                padding: 20px 30px;
+                width: 100%;
+                max-width: 100%;
+            }
+            .print-bar {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="print-bar">
+        <button class="print-btn" onclick="window.print()">Télécharger / Imprimer en PDF</button>
+    </div>
+
+    <div class="cv-page">
+        <!-- En-tête -->
+        <div class="header">
+            <h1>Fatimato Alyass</h1>
+            <div class="subtitle">Étudiante en Développement Digital | Développeuse Web & Python</div>
+            <div class="contact-info">
+                Guelmim, Maroc &bull; fatimatoalyssa@gmail.com <br>
+                Portfolio : <a href="https://github.io" target="_blank">fatitafato.github.io</a> &bull; GitHub : ://github.com
+            </div>
+        </div>
+
+        <!-- Profil -->
+        <div class="section">
+            <div class="section-left">Profil</div>
+            <div class="section-right">
+                Étudiante motivée en Développement Digital, dotée de solides bases en création de sites web (HTML5, CSS3) et en programmation orientée objet (Python). À la recherche d'un stage ou d'une opportunité pratique pour mettre en œuvre mes compétences techniques au sein d'une équipe dynamique.
+            </div>
+        </div>
+
+        <!-- Formation -->
+        <div class="section">
+            <div class="section-left">Formation</div>
+            <div class="section-right">
+                <div class="item">
+                    <div class="item-header">
+                        <span>Technicien Spécialisé en Développement Digital</span>
+                        <span class="item-date">2026 - Présent</span>
+                    </div>
+                    <div>OFPPT / Établissement de Formation — Maroc</div>
+                </div>
+                <div class="item">
+                    <div class="item-header">
+                        <span>Baccalauréat</span>
+                        <span class="item-date">2026</span>
+                    </div>
+                    <div>Lycée — Guelmim, Maroc</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Projets Académiques -->
+        <div class="section">
+            <div class="section-left">Projets Académiques</div>
+            <div class="section-right">
+                <div class="item">
+                    <div class="item-header">
+                        <span>Portfolio Professionnel en Ligne</span>
+                        <span class="item-date">2026</span>
+                    </div>
+                    <ul>
+                        <li>Conception et déploiement d'un site portfolio responsive avec HTML5 et CSS3.</li>
+                        <li>Hébergement du code source et mise en ligne continue via Git et GitHub Pages.</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <div class="item-header">
+                        <span>Application Web Multi-pages & Formulaires</span>
+                        <span class="item-date">2026</span>
+                    </div>
+                    <ul>
+                        <li>Développement d'interfaces utilisateurs structurées (inscription, authentification, CV web).</li>
+                        <li>Optimisation de la mise en page et de l'expérience utilisateur avec CSS3.</li>
+                    </ul>
+                </div>
+                <div class="item">
+                    <div class="item-header">
+                        <span>Applications Console en Python (POO)</span>
+                        <span class="item-date">2026</span>
+                    </div>
+                    <ul>
+                        <li>Modélisation de classes, gestion de données et résolution de problèmes algorithmiques.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Compétences -->
+        <div class="section">
+            <div class="section-left">Compétences</div>
+            <div class="section-right">
+                <div class="item">
+                    <strong>Développement Web :</strong> HTML5, CSS3, Responsive Design, Structuration de pages.
+                </div>
+                <div class="item">
+                    <strong>Programmation :</strong> Python, Programmation Orientée Objet (POO), Algorithmique.
+                </div>
+                <div class="item">
+                    <strong>Outils & Versionning :</strong> Git, GitHub, GitHub Pages, VS Code.
+                </div>
+            </div>
+        </div>
+
+        <!-- Langues & Qualités -->
+        <div class="section">
+            <div class="section-left">Langues & Atouts</div>
+            <div class="section-right">
+                <div class="item">
+                    <strong>Langues :</strong> Arabe (Langue maternelle), Français (Courant / Technique), Anglais (Intermédiaire).
+                </div>
+                <div class="item">
+                    <strong>Qualités :</strong> Esprit analytique, autonomie, travail en équipe, apprentissage rapide.
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
