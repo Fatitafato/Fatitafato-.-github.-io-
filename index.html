@@ -1,19 +1,158 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, intial-scale=1.0 ">
-    <title>Document</title>
-    <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Développemet Digital</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background: linear-gradient(135deg, #1e3c72, #2a5298);
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+        header p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+        }
+        section {
+            background: white;
+            padding: 30px;
+            margin-bottom: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+        h2 {
+            color: #1e3c72;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #2a5298;
+            display: inline-block;
+            padding-bottom: 5px;
+        }
+        .skills-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+        .skill-tag {
+            background: #e1ecf4;
+            color: #1e3c72;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .project-card {
+            border: 1px solid #e0e0e0;
+            padding: 20px;
+            border-radius: 8px;
+            transition: transform 0.2s;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+            border-color: #2a5298;
+        }
+        .project-card h3 {
+            margin-bottom: 10px;
+            color: #2a5298;
+        }
+        .contact-btn {
+            display: inline-block;
+            background: #2a5298;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            margin-top: 10px;
+        }
+        .contact-btn:hover {
+            background: #1e3c72;
+        }
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #777;
+            font-size: 0.9rem;
+        }
+    </style>
 </head>
 <body>
-    <div class="box">Rouge</div>
-    <p>bonjour tout le monde</p>
-    <a href="https://www.google.com"> Google </a>
-    <ul>
-        <li> Item 1</li>
-        <li> Item 2</li>
-        <li> Item 3</li>
-    </ul>
+
+    <header>
+        <h1>Fatimato Alyass</h1>
+        <p>Étudiante en Développement Digital | Développeuse Web & Python</p>
+    </header>
+
+    <div class="container">
+        <section id="about">
+            <h2>À propos de moi</h2>
+            <p>Passionnée par le développement web et la programmation orientée objet, je conçois des sites web modernes et des applications structurées. Actuellement en formation en Développement Digital, je cherche constamment à améliorer mes compétences techniques à travers des projets pratiques.</p>
+        </section>
+
+        <section id="skills">
+            <h2>Compétences Techniques</h2>
+            <div class="skills-grid">
+                <span class="skill-tag">HTML5</span>
+                <span class="skill-tag">CSS3</span>
+                <span class="skill-tag">Python (POO)</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">Responsive Design</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Mes Projets & TPs</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Site Web Multi-pages (TP3)</h3>
+                    <p>Création d'un site complet intégrant un CV en ligne, des formulaires d'inscription et d'authentification.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Design & Mise en page (TP4)</h3>
+                    <p>Conception d'une interface web structurée et stylisée avec HTML5 et CSS3.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Projets Python (POO)</h3>
+                    <p>Développement d'exercices et d'applications basés sur la programmation orientée objet.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p>Vous souhaitez collaborer ou en savoir plus sur mon parcours ? N'hésitez pas à me contacter.</p>
+            <a href="mailto:fatimatoalyssa@gmail.com" class="contact-btn">M'envoyer un Email</a>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Fatimato - Tous droits réservés.</p>
+    </footer>
 </body>
 </html>
